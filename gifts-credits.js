@@ -918,44 +918,6 @@ window.SM_GIFT_INFO = {
    }
   ]
  },
- "cn-getaway": {
-  "img": "img/gifts/cn-getaway",
-  "photo": {
-   "by": "Chensiyuan",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:1_xitang_zhejiang_2023.jpg"
-  }
- },
- "cn-night-shanghai": {
-  "img": "img/gifts/cn-night-shanghai",
-  "photo": {
-   "by": "xiquinhosilva",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_(32208802494).jpg"
-  },
-  "gallery": [
-   {
-    "img": "img/gifts/cn-night-shanghai-g1",
-    "photo": {
-     "by": "David Zhang from Canada",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "source": "https://commons.wikimedia.org/wiki/File:A_night_at_the_Bund_in_Shanghai.jpg"
-    }
-   },
-   {
-    "img": "img/gifts/cn-night-shanghai-g2",
-    "photo": {
-     "by": "DvTor8303",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund_at_night_20260417_(4).jpg"
-    }
-   }
-  ]
- },
  "cn-moller": {
   "wiki": {
    "en": "https://en.wikipedia.org/wiki/Moller_Villa",
@@ -1022,28 +984,28 @@ window.SM_GIFT_INFO = {
  "ph-coronhotel": {
   "img": "img/gifts/ph-coronhotel",
   "photo": {
-   "by": "Monette Nyem",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Cayangan_Lake,_Coron_Islands,_Philippines_-_panoramio.jpg"
+   "by": "Ray in Manila",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Barlas_Island,_Honda_Bay,_Palawan,_Philippines_-_23878605339.jpg"
   },
   "gallery": [
    {
     "img": "img/gifts/ph-coronhotel-g1",
     "photo": {
-     "by": "Matikas 0805",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Coron_from_Mount_Tapyas.JPG"
+     "by": "Ray in Manila",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Barlas_Island,_Honda_Bay,_Palawan,_Philippines.jpg"
     }
    },
    {
     "img": "img/gifts/ph-coronhotel-g2",
     "photo": {
-     "by": "Patrickroque01",
+     "by": "Filipinayzd",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Coron_sleeping_giant_rock_formation_(Coron,_Palawan;_03-16-2024).jpg"
+     "source": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Bay_taken_from_Hotel_Palacio.jpg"
     }
    }
   ]
@@ -1126,11 +1088,31 @@ window.SM_GIFT_INFO = {
  "ph-ferry": {
   "img": "img/gifts/ph-ferry",
   "photo": {
-   "by": "Patrickroque01",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Coron_skyline_Tapyas_(Coron,_Palwan;_03-16-2024).jpg"
-  }
+   "by": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Port_Barton,_Boats,_Palawan,_Philippines.jpg"
+  },
+  "gallery": [
+   {
+    "img": "img/gifts/ph-ferry-g1",
+    "photo": {
+     "by": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Port_Barton,_Bay,_Palawan,_Philippines.jpg"
+    }
+   },
+   {
+    "img": "img/gifts/ph-ferry-g2",
+    "photo": {
+     "by": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Port_Barton,_Bay_coastline,_Sunset_on_the_beach,_Palawan,_Philippines.jpg"
+    }
+   }
+  ]
  },
  "any-massage": {
   "img": "img/gifts/any-massage",
