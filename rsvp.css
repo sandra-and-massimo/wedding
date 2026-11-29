@@ -64,13 +64,8 @@ legend + .hint { margin-top: 2px; }
 .mail-note p { grid-column: 2; }
 .mail-note p + p { margin-top: 6px; }
 .mail-ic { grid-row: 1 / span 2; width: 28px; height: 28px; fill: var(--blue); margin-top: 2px; }
-.next-gift { margin-top: 28px; padding-top: 24px; border-top: 2px solid var(--navy); }
-.next-gift h4 { font-size: clamp(1.4rem, 1vw + 1.1rem, 1.9rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
-.next-gift p { margin-top: 8px; max-width: 52ch; }
-.next-gift .btn--navy { margin-top: 18px; }
 .result-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 28px; }
-@media (max-width: 560px) { .next-gift .btn--navy { display: flex; width: 100%; } }
-.mail-note.is-error { background: #FFF1EB; }
+@media (max-width: 560px) { .mail-note.is-error { background: #FFF1EB; }
 .mail-note .resend { margin-top: 4px; }
 .mail-detail { font-size: .85rem; opacity: .85; overflow-wrap: anywhere; }
 

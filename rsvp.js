@@ -190,10 +190,6 @@
         (r.detail ? '<p class="mail-detail">' + esc(t("r.detail", { detail: r.detail })) + "</p>" : "");
       h.push('<div class="mail-note' + (r.mailed ? "" : " is-error") + '">' + icon("envelope-simple", "ic mail-ic") + mail + "</div>");
     }
-    if (r.kind !== "exists") {
-      h.push('<div class="next-gift"><h4>' + esc(t("giftcta.title")) + "</h4><p>" + esc(t("giftcta.text")) + "</p>" +
-        '<a class="btn btn--navy" href="honeymoon.html#' + lang() + '">' + esc(t("giftcta.button")) + "</a></div>");
-    }
     h.push('<p class="result-actions">' +
       (editKey && editable ? '<button type="button" class="btn-text" data-act="edit">' + icon("arrow-left") + "<span>" + esc(t("r.edit")) + "</span></button>" : "") +
       (r.kind === "locked" ? '<button type="button" class="btn-text" data-act="notyou">' + esc(t("r.notYou")) + "</button>" : "") +

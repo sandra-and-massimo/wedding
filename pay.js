@@ -26,11 +26,18 @@
       '<button type="button" class="copy" data-copy="' + esc(value) + '">' + icon("copy") + "<span>" + esc(t("g.copy")) + "</span></button></dd></div>";
   }
 
-  // Bank transfer, Revolut and PayPal; whatever is empty in gift-config.js is left out.
+  // Bank transfers (euros, Swiss francs), Revolut and PayPal; whatever is empty in gift-config.js
+  // (or still says "PASTE HERE") is left out.
+  function filled(v) { return v && !/^PASTE HERE/i.test(v); }
+  function bank(acc, title) {
+    if (!acc || !filled(acc.iban)) return "";
+    return '<section class="pay"><h4>' + esc(t(title)) + "</h4><dl>" +
+      row(t("g.holder"), acc.holder) + row(t("g.iban"), acc.iban) + row(t("g.bic"), acc.bic) + "</dl></section>";
+  }
   function html() {
-    var bank = row(t("g.holder"), PAY.holder) + row(t("g.iban"), PAY.iban) + row(t("g.bic"), PAY.bic);
-    var out = "";
-    if (bank) out += '<section class="pay"><h4>' + esc(t("g.bank")) + "</h4><dl>" + bank + "</dl></section>";
+    var out = bank(PAY.eur, "g.bankEur") + bank(PAY.chf, "g.bankChf");
+    if (!filled(PAY.revolut)) PAY.revolut = "";
+    if (!filled(PAY.paypal)) PAY.paypal = "";
     if (PAY.revolut) out += '<section class="pay"><h4>' + esc(t("g.revolut")) + "</h4><dl>" + row("", PAY.revolut) + "</dl></section>";
     if (PAY.paypal) out += '<section class="pay"><h4>' + esc(t("g.paypal")) + "</h4><dl>" + row("", PAY.paypal) + '</dl><p class="pay-note">' + esc(t("g.paypalNote")) + "</p></section>";
     return out;
