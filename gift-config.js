@@ -18,13 +18,13 @@ window.SM_GIFT_CONFIG = {
     // Bank transfer in euros
     eur: {
       holder: "Sandra Palau Montava",
-      iban: "PASTE HERE: IBAN",
-      bic: ""
+      iban: "ES39 0128 0061 1601 0004 2661",
+      bic: "BKBKESMMXXX"
     },
     // Bank transfer in Swiss francs
     chf: {
       holder: "Massimo Toscanelli",
-      iban: "PASTE HERE: IBAN",
+      iban: "CH90 0840 1000 0705 4689 4",
       bic: "MIGRCHZZXXX"
     },
     revolut: "https://revolut.me/max_186",
