@@ -477,70 +477,114 @@ window.SM_GIFT_INFO = {
    }
   ]
  },
- "ph-wrecks": {
-  "wiki": {
-   "en": "https://en.wikipedia.org/wiki/Coron_Island",
-   "it": "https://it.wikipedia.org/wiki/Coron_(isola)",
-   "es": "https://es.wikipedia.org/wiki/Isla_de_Cor%C3%B3n"
-  },
-  "img": "img/gifts/ph-wrecks",
+ "ph-elnido": {
+  "img": "img/gifts/ph-elnido",
   "photo": {
-   "by": "Franz C. Trinidad",
+   "by": "Kalithecat00",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Twin_Lagoon,_Coron,_Palawan.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay_December_2018.jpg"
   },
   "gallery": [
    {
-    "img": "img/gifts/ph-wrecks-g1",
+    "img": "img/gifts/ph-elnido-g1",
     "photo": {
-     "by": "geLowfish",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Lagoon_from_Coron_Palawan.jpg"
+     "by": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg"
     }
    },
    {
-    "img": "img/gifts/ph-wrecks-g2",
-    "photo": {
-     "by": "André Héroux",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Pier_of_Kayangan_lagoon,_Coron,_Palawan_-_panoramio.jpg"
-    }
-   }
-  ]
- },
- "ph-expedition": {
-  "wiki": {
-   "en": "https://en.wikipedia.org/wiki/Palawan",
-   "it": "https://it.wikipedia.org/wiki/Provincia_di_Palawan",
-   "es": "https://es.wikipedia.org/wiki/Provincia_de_Palawan"
-  },
-  "img": "img/gifts/ph-expedition",
-  "photo": {
-   "by": "Michael",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:LONELY_OUTRIGGER.jpg"
-  },
-  "gallery": [
-   {
-    "img": "img/gifts/ph-expedition-g1",
+    "img": "img/gifts/ph-elnido-g2",
     "photo": {
      "by": "Rocket03",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
      "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Islands.jpg"
     }
-   },
+   }
+  ]
+ },
+ "ph-sibaltan": {
+  "img": "img/gifts/ph-sibaltan",
+  "photo": {
+   "by": "Liisalaukkanen",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Snorkeling_in_the_Green_Lagoon,_Bacuit_Bay.JPG"
+  },
+  "gallery": [
    {
-    "img": "img/gifts/ph-expedition-g2",
+    "img": "img/gifts/ph-sibaltan-g1",
     "photo": {
-     "by": "Lancegio2020",
+     "by": "Charles J. Sharp",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Kayaking_in_Cadlao_island_El_Nido,_Palawan.jpg"
+     "source": "https://commons.wikimedia.org/wiki/File:Blacktip_reef_shark_(Carcharhinus_melanopterus)_Moorea.jpg"
+    }
+   }
+  ]
+ },
+ "ph-underground": {
+  "wiki": {
+   "en": "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park",
+   "it": "https://it.wikipedia.org/wiki/Parco_nazionale_del_fiume_sotterraneo_di_Puerto_Princesa",
+   "es": "https://es.wikipedia.org/wiki/Parque_nacional_del_r%C3%ADo_subterr%C3%A1neo_de_Puerto_Princesa"
+  },
+  "img": "img/gifts/ph-underground",
+  "photo": {
+   "by": "Jessartcam",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Palawan_Underground_river.jpg"
+  },
+  "gallery": [
+   {
+    "img": "img/gifts/ph-underground-g1",
+    "photo": {
+     "by": "Mike Gonzalez",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Underground_River.jpg"
+    }
+   },
+   {
+    "img": "img/gifts/ph-underground-g2",
+    "photo": {
+     "by": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Subterranean_River_Cave,_Palawan,_Philippines.jpg"
+    }
+   }
+  ]
+ },
+ "ph-morgan": {
+  "img": "img/gifts/ph-morgan",
+  "photo": {
+   "by": "Lancegio2020",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kayaking_in_Cadlao_island_El_Nido,_Palawan.jpg"
+  },
+  "gallery": [
+   {
+    "img": "img/gifts/ph-morgan-g1",
+    "photo": {
+     "by": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Corong_Corong,_El_Nido,_Palawan_Island,_Philippines.jpg"
+    }
+   },
+   {
+    "img": "img/gifts/ph-morgan-g2",
+    "photo": {
+     "by": "Michael",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "source": "https://commons.wikimedia.org/wiki/File:LONELY_OUTRIGGER.jpg"
     }
    }
   ]
@@ -1009,44 +1053,6 @@ window.SM_GIFT_INFO = {
     }
    }
   ]
- },
- "ph-salao": {
-  "img": "img/gifts/ph-salao",
-  "photo": {
-   "by": "Kalithecat00",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay_December_2018.jpg"
-  },
-  "gallery": [
-   {
-    "img": "img/gifts/ph-salao-g1",
-    "photo": {
-     "by": "Vyacheslav Argenberg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg"
-    }
-   },
-   {
-    "img": "img/gifts/ph-salao-g2",
-    "photo": {
-     "by": "Vyacheslav Argenberg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Corong_Corong,_El_Nido,_Palawan_Island,_Philippines.jpg"
-    }
-   }
-  ]
- },
- "ph-funnylion": {
-  "img": "img/gifts/ph-funnylion",
-  "photo": {
-   "by": "mendhak",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Luli_Island,_Honda_Bay,_Palawan,_Philippines.jpg"
-  }
  },
  "ph-massage": {
   "wiki": {
