@@ -480,28 +480,28 @@ window.SM_GIFT_INFO = {
  "ph-elnido": {
   "img": "img/gifts/ph-elnido",
   "photo": {
-   "by": "Kalithecat00",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay_December_2018.jpg"
+   "by": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg"
   },
   "gallery": [
    {
     "img": "img/gifts/ph-elnido-g1",
     "photo": {
-     "by": "Vyacheslav Argenberg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg"
+     "by": "Rocket03",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Islands.jpg"
     }
    },
    {
     "img": "img/gifts/ph-elnido-g2",
     "photo": {
-     "by": "Rocket03",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Islands.jpg"
+     "by": "lumoplank",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "source": "https://commons.wikimedia.org/wiki/File:Matinloc_Island,_El_Nido_-_ElNido2089.jpg"
     }
    }
   ]
@@ -518,10 +518,19 @@ window.SM_GIFT_INFO = {
    {
     "img": "img/gifts/ph-sibaltan-g1",
     "photo": {
-     "by": "Charles J. Sharp",
+     "by": "Diego Delso",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source": "https://commons.wikimedia.org/wiki/File:Blacktip_reef_shark_(Carcharhinus_melanopterus)_Moorea.jpg"
+     "source": "https://commons.wikimedia.org/wiki/File:Pez_payaso_com%C3%BAn_(Amphiprion_ocellaris)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_Anilao,_Filipinas,_2023-08-22,_DD_08.jpg"
+    }
+   },
+   {
+    "img": "img/gifts/ph-sibaltan-g2",
+    "photo": {
+     "by": "Vyacheslav Argenberg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Sea_coral,_clear_turquoise_water,_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg"
     }
    }
   ]
