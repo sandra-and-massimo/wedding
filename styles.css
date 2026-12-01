@@ -227,6 +227,25 @@ p { text-wrap: pretty; }
 .hotel-km { flex: none; font-size: clamp(1.5rem, 1vw + 1.1rem, 2.1rem); font-weight: 800; color: var(--orange-ink); letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 
+/* ---------- our adventures so far ---------- */
+.memories { background: var(--canvas); padding-block: calc(var(--d) / 2 + clamp(64px, 8vw, 112px)) clamp(24px, 3vw, 40px); }
+.memories .lede { margin-top: 16px; }
+.prints { list-style: none; padding: 0; margin-top: clamp(36px, 4vw, 56px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px) clamp(20px, 4vw, 64px); }
+.prints .polaroid { max-width: 290px; margin-inline: auto; }
+.prints li:nth-child(1) .polaroid { --r: -4deg; }
+.prints li:nth-child(2) .polaroid { --r: 3deg; margin-top: 40px; }
+.prints li:nth-child(3) .polaroid { --r: -2deg; }
+.prints li:nth-child(4) .polaroid { --r: 5deg; }
+.prints li:nth-child(5) .polaroid { --r: -5deg; margin-top: 40px; }
+.prints li:nth-child(6) .polaroid { --r: 2deg; }
+.memories + .gift-cta { padding-top: clamp(64px, 8vw, 112px); }
+@media (max-width: 760px) {
+  .prints { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; padding-inline: 6px; }
+  .prints .polaroid { padding: 7px 7px 28px; }
+  .prints li:nth-child(n) .polaroid { margin-top: 0; }
+  .prints li:nth-child(even) .polaroid { margin-top: 28px; }
+}
+
 /* ---------- honeymoon invitation ---------- */
 .gift-cta { position: relative; background: var(--canvas); padding-block: calc(var(--d) / 2 + clamp(64px, 8vw, 112px)) clamp(80px, 9vw, 120px); }
 .gift-cta-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(40px, 6vw, 96px); align-items: center; }

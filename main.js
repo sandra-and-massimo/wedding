@@ -10,7 +10,6 @@
       "hero.date": "Saturday 8 May 2027",
       "hero.region": "Le Marche, Italy",
       "rsvp.button": "RSVP",
-      "alt.lakeClose": "Sandra and Massimo hugging on the snowy shore of a frozen lake",
       "alt.pyramid": "Sandra and Massimo in front of the pyramid at Chichén Itzá",
       "alt.camels": "Sandra and Massimo riding camels in the desert",
       "alt.lakeWide": "Sandra and Massimo standing in the snow at the edge of a frozen lake, with a snowy forest behind",
@@ -75,8 +74,17 @@
       "g.copied": "Copied",
       "g.directIntro": "Here's everything you need. If you'd like us to know the gift is from you, write your name in the payment description.",
       "g.directThanks": "Thank you, from both of us!",
-      "alt.harbour": "Sandra and Massimo on a harbour wall in winter, with a lighthouse and a lion statue on the water behind them",
-      "foot.date": "Saturday 8 May 2027 · Torre di Palme & Porto San Giorgio"
+      "foot.date": "Saturday 8 May 2027 · Torre di Palme & Porto San Giorgio",
+      "alt.santorini": "Sandra and Massimo sitting on a white wall in Santorini, with the sea and the caldera behind them",
+      "alt.machupicchu": "Sandra and Massimo at Machu Picchu, with the ruins and the green mountains behind them",
+      "alt.venice": "Sandra and Massimo by the Grand Canal in Venice, with the Rialto Bridge behind them",
+      "alt.mexico": "Sandra and Massimo at sunset above the palm trees, with the Caribbean Sea behind them",
+      "alt.courtyard": "Sandra and Massimo in a courtyard with a carved arch and colourful tiles",
+      "alt.piazza": "Sandra and Massimo in an Italian square, in front of a town hall with a clock tower",
+      "alt.walls": "Sandra and Massimo on old city walls in the sun, with cathedral towers behind them",
+      "alt.cove": "Sandra and Massimo by a turquoise cove among the rocks",
+      "memories.title": "Our adventures so far",
+      "memories.text": "A few of the places we've discovered together."
     },
 
     it: {
@@ -87,7 +95,6 @@
       "hero.date": "Sabato 8 maggio 2027",
       "hero.region": "Marche, Italia",
       "rsvp.button": "Conferma la presenza",
-      "alt.lakeClose": "Sandra e Massimo abbracciati sulla riva innevata di un lago ghiacciato",
       "alt.pyramid": "Sandra e Massimo davanti alla piramide di Chichén Itzá",
       "alt.camels": "Sandra e Massimo a dorso di cammello nel deserto",
       "alt.lakeWide": "Sandra e Massimo sulla neve in riva a un lago ghiacciato, con un bosco innevato alle spalle",
@@ -152,8 +159,17 @@
       "g.copied": "Copiato",
       "g.directIntro": "Ecco tutto quello che vi serve. Se volete che sappiamo che il regalo è vostro, scrivete il vostro nome nella causale.",
       "g.directThanks": "Grazie di cuore da parte di tutti e due!",
-      "alt.harbour": "Sandra e Massimo sul molo di un porto in inverno, con un faro e la statua di un leone sull'acqua alle spalle",
-      "foot.date": "Sabato 8 maggio 2027 · Torre di Palme e Porto San Giorgio"
+      "foot.date": "Sabato 8 maggio 2027 · Torre di Palme e Porto San Giorgio",
+      "alt.santorini": "Sandra e Massimo seduti su un muretto bianco a Santorini, con il mare e la caldera alle spalle",
+      "alt.machupicchu": "Sandra e Massimo a Machu Picchu, con le rovine e le montagne verdi alle spalle",
+      "alt.venice": "Sandra e Massimo sul Canal Grande a Venezia, con il ponte di Rialto alle spalle",
+      "alt.mexico": "Sandra e Massimo al tramonto sopra le palme, con il mar dei Caraibi alle spalle",
+      "alt.courtyard": "Sandra e Massimo in un cortile con un arco intagliato e piastrelle colorate",
+      "alt.piazza": "Sandra e Massimo in una piazza italiana, davanti a un palazzo comunale con la torre dell'orologio",
+      "alt.walls": "Sandra e Massimo al sole su antiche mura, con le torri di una cattedrale alle spalle",
+      "alt.cove": "Sandra e Massimo davanti a una caletta turchese tra gli scogli",
+      "memories.title": "Le nostre avventure finora",
+      "memories.text": "Alcuni dei posti che abbiamo scoperto insieme."
     },
 
     es: {
@@ -164,7 +180,6 @@
       "hero.date": "Sábado, 8 de mayo de 2027",
       "hero.region": "Las Marcas, Italia",
       "rsvp.button": "Confirmar asistencia",
-      "alt.lakeClose": "Sandra y Massimo abrazados en la orilla nevada de un lago helado",
       "alt.pyramid": "Sandra y Massimo delante de la pirámide de Chichén Itzá",
       "alt.camels": "Sandra y Massimo montando en camello en el desierto",
       "alt.lakeWide": "Sandra y Massimo sobre la nieve a orillas de un lago helado, con un bosque nevado detrás",
@@ -229,8 +244,17 @@
       "g.copied": "Copiado",
       "g.directIntro": "Aquí tenéis todo lo necesario. Si queréis que sepamos que el regalo es vuestro, escribid vuestro nombre en el concepto.",
       "g.directThanks": "¡Gracias de corazón de parte de los dos!",
-      "alt.harbour": "Sandra y Massimo en el muelle de un puerto en invierno, con un faro y la estatua de un león sobre el agua detrás",
-      "foot.date": "Sábado, 8 de mayo de 2027 · Torre di Palme y Porto San Giorgio"
+      "foot.date": "Sábado, 8 de mayo de 2027 · Torre di Palme y Porto San Giorgio",
+      "alt.santorini": "Sandra y Massimo sentados en un muro blanco en Santorini, con el mar y la caldera detrás",
+      "alt.machupicchu": "Sandra y Massimo en Machu Picchu, con las ruinas y las montañas verdes detrás",
+      "alt.venice": "Sandra y Massimo junto al Gran Canal de Venecia, con el puente de Rialto detrás",
+      "alt.mexico": "Sandra y Massimo al atardecer sobre las palmeras, con el mar Caribe detrás",
+      "alt.courtyard": "Sandra y Massimo en un patio con un arco tallado y azulejos de colores",
+      "alt.piazza": "Sandra y Massimo en una plaza italiana, delante de un ayuntamiento con torre del reloj",
+      "alt.walls": "Sandra y Massimo al sol sobre una antigua muralla, con las torres de una catedral detrás",
+      "alt.cove": "Sandra y Massimo junto a una cala turquesa entre las rocas",
+      "memories.title": "Nuestras aventuras hasta ahora",
+      "memories.text": "Algunos de los lugares que hemos descubierto juntos."
     }
   };
 
