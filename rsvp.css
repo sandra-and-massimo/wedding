@@ -36,6 +36,7 @@ legend + .hint { margin-top: 2px; }
 .person { display: grid; grid-template-columns: minmax(0, 1fr) auto auto 40px; align-items: end; gap: 10px 14px; padding: 14px 0; border-top: 1px solid rgb(10 46 92 / .16); }
 .person:last-child { border-bottom: 1px solid rgb(10 46 92 / .16); }
 .person .field { margin: 0; }
+.person-names { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 14px; min-width: 0; }
 .person-age input { width: 84px; }
 .check { display: inline-flex; align-items: center; gap: 8px; min-height: 50px; font-weight: 700; cursor: pointer; }
 .check input { width: 22px; height: 22px; accent-color: var(--navy); }
@@ -43,7 +44,7 @@ legend + .hint { margin-top: 2px; }
 .add-person { margin-top: 14px; }
 @media (max-width: 560px) {
   .person { grid-template-columns: auto auto 1fr; }
-  .person-name { grid-column: 1 / -2; }
+  .person-names { grid-column: 1 / -2; }
   .person-remove { grid-column: 3; grid-row: 1; justify-self: end; }
   .check { grid-column: 1; }
   .person-age { grid-column: 2 / -1; }

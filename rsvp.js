@@ -62,8 +62,11 @@
   function renderPeople() {
     $("people").innerHTML = people.map(function (p, i) {
       return '<li class="person" data-i="' + i + '">' +
-        '<div class="field person-name"><label for="p-name-' + i + '">' + esc(t("r.companionName")) + "</label>" +
-        '<input id="p-name-' + i + '" class="p-name" maxlength="80" autocomplete="off" value="' + esc(p.name) + '"></div>' +
+        '<div class="person-names">' +
+        '<div class="field"><label for="p-first-' + i + '">' + esc(t("r.first")) + "</label>" +
+        '<input id="p-first-' + i + '" class="p-first" maxlength="60" autocomplete="off" required value="' + esc(p.first) + '"></div>' +
+        '<div class="field"><label for="p-last-' + i + '">' + esc(t("r.last")) + "</label>" +
+        '<input id="p-last-' + i + '" class="p-last" maxlength="60" autocomplete="off" required value="' + esc(p.last) + '"></div></div>' +
         '<label class="check"><input type="checkbox" class="p-child"' + (p.child ? " checked" : "") + "><span>" + esc(t("r.child")) + "</span></label>" +
         '<div class="field person-age"' + (p.child ? "" : " hidden") + '><label for="p-age-' + i + '">' + esc(t("r.age")) + "</label>" +
         '<input id="p-age-' + i + '" class="p-age" type="number" inputmode="numeric" min="0" max="17" value="' + (p.age == null ? "" : p.age) + '"></div>' +
@@ -96,7 +99,11 @@
     form.first.value = r.first_name || "";
     form.last.value = r.last_name || "";
     setRadio("attending", r.attending === true ? "yes" : r.attending === false ? "no" : null);
-    people = (r.companions || []).map(function (c) { return { name: c.name || "", child: !!c.child, age: c.age == null ? null : c.age }; });
+    people = (r.companions || []).map(function (c) {
+      var first = c.first, last = c.last;
+      if (first == null && last == null) { var n = (c.name || "").trim(), k = n.indexOf(" "); first = k < 0 ? n : n.slice(0, k); last = k < 0 ? "" : n.slice(k + 1); }
+      return { first: first || "", last: last || "", child: !!c.child, age: c.age == null ? null : c.age };
+    });
     setRadio("shuttle", r.shuttle === true ? "yes" : r.shuttle === false ? "no" : null);
     seats = r.shuttle_seats || Math.max(1, 1 + people.length); seatsTouched = !!r.shuttle_seats;
     $("r-intol").value = r.intolerances || "";
@@ -112,7 +119,7 @@
       first_name: form.first.value.trim(),
       last_name: form.last.value.trim(),
       attending: attending === "yes" ? true : attending === "no" ? false : null,
-      companions: attending === "yes" ? people.map(function (p) { return { name: p.name.trim(), child: !!p.child, age: p.child ? p.age : null }; }) : [],
+      companions: attending === "yes" ? people.map(function (p) { return { first: p.first.trim(), last: p.last.trim(), child: !!p.child, age: p.child ? p.age : null }; }) : [],
       shuttle: attending === "yes" && shuttle ? shuttle === "yes" : null,
       shuttle_seats: attending === "yes" && shuttle === "yes" ? seats : null,
       intolerances: attending === "yes" ? $("r-intol").value.trim() : "",
@@ -135,7 +142,9 @@
     if (p.attending === null) return ["r.errAttending", form.querySelector('input[name="attending"]')];
     for (var i = 0; i < p.companions.length; i++) {
       var c = p.companions[i];
-      if (!c.name) return ["r.errCompanion", $("p-name-" + i)];
+      $("p-first-" + i).setAttribute("aria-invalid", String(!c.first));
+      $("p-last-" + i).setAttribute("aria-invalid", String(!c.last));
+      if (!c.first || !c.last) return ["r.errCompanion", $(c.first ? "p-last-" + i : "p-first-" + i)];
       if (c.child && (c.age === null || c.age === "" || isNaN(c.age) || c.age < 0 || c.age > 17)) return ["r.errAge", $("p-age-" + i)];
     }
     return null;
@@ -157,7 +166,7 @@
     row("r.sumComing", esc(t(d.attending ? "r.yes" : "r.no")));
     if (d.attending) {
       var c = (d.companions || []).map(function (p) {
-        return esc(p.name) + (p.child ? " (" + esc(t("r.childAge", { age: p.age == null ? "?" : p.age })) + ")" : "");
+        return esc(p.first != null ? (p.first + " " + (p.last || "")).trim() : p.name) + (p.child ? " (" + esc(t("r.childAge", { age: p.age == null ? "?" : p.age })) + ")" : "");
       });
       row("r.sumWith", c.length ? c.join("<br>") : esc(t("r.sumNobody")));
       row("r.sumShuttle", esc(d.shuttle ? String(d.shuttle_seats) : t("r.noShort")));
@@ -261,16 +270,17 @@
     var el = e.target, li = el.closest(".person");
     if (li) {
       var i = +li.getAttribute("data-i");
-      if (el.classList.contains("p-name")) people[i].name = el.value;
+      if (el.classList.contains("p-first")) people[i].first = el.value;
+      if (el.classList.contains("p-last")) people[i].last = el.value;
       if (el.classList.contains("p-age")) people[i].age = el.value === "" ? null : parseInt(el.value, 10);
     }
     if (el.getAttribute("aria-invalid") === "true" && el.value.trim()) el.removeAttribute("aria-invalid");
   });
   $("add-person").addEventListener("click", function () {
-    people.push({ name: "", child: false, age: null });
+    people.push({ first: "", last: "", child: false, age: null });
     if (!seatsTouched) seats = Math.max(1, 1 + people.length);
     renderPeople(); renderSeats();
-    $("p-name-" + (people.length - 1)).focus();
+    $("p-first-" + (people.length - 1)).focus();
   });
   $("people").addEventListener("click", function (e) {
     var b = e.target.closest(".person-remove");
